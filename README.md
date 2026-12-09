@@ -11,17 +11,15 @@
 ## <div align="center">Focus Areas</div>
 
 <div align="center">
-  <strong>Where AI meets infrastructure</strong>
-  <br><br>
   <img src="https://img.shields.io/badge/LLMOps-0b3a45?style=for-the-badge&labelColor=0b3a45" alt="LLMOps" />
   <img src="https://img.shields.io/badge/AIOps-0b3a45?style=for-the-badge&labelColor=0b3a45" alt="AIOps" />
   <img src="https://img.shields.io/badge/FinOps-0b3a45?style=for-the-badge&labelColor=0b3a45" alt="FinOps" />
   <br>
-  <img src="https://img.shields.io/badge/Governance-0b3a45?style=for-the-badge&labelColor=0b3a45" alt="Governance" />
+  <img src="https://img.shields.io/badge/Cloud%20Governance-0b3a45?style=for-the-badge&labelColor=0b3a45" alt="Cloud Governance" />
   <img src="https://img.shields.io/badge/Release%20Management-0b3a45?style=for-the-badge&labelColor=0b3a45" alt="Release Management" />
-  <img src="https://img.shields.io/badge/Full--Stack%20Development-0b3a45?style=for-the-badge&labelColor=0b3a45" alt="Full-Stack Development" />
+  <img src="https://img.shields.io/badge/Full%20Stack%20Development-0b3a45?style=for-the-badge&labelColor=0b3a45" alt="Full Stack Development" />
   <br><br>
-  <img src="https://img.shields.io/badge/Open%20to%20Work-00F5FF?style=flat-square&labelColor=0d1117&color=00F5FF" alt="Open to Work" />
+  <img src="https://img.shields.io/badge/OPEN%20TO%20WORK-2ea043?style=for-the-badge&labelColor=2ea043" alt="Open to Work" />
 </div>
 
 ---
