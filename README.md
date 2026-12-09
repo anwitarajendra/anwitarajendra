@@ -8,24 +8,21 @@
 
 ---
 
-## `~/about`
+## <div align="center">Focus Areas</div>
 
-```bash
-anwita@cloud:~$ whoami
-Anwita Rao — final-year Information Science & Engineering student, JSSSTU Mysore
-
-anwita@cloud:~$ cat interests.txt
-→ LLMOps · AIOps
-→ FinOps · Governance · Release Management
-→ Cloud & DevOps: AWS, Docker, Kubernetes, CI/CD
-→ Full-stack software development
-→ RAG and LLM-powered tooling
-
-anwita@cloud:~$ cat status.txt
-status      : open to work 🟢
-collaborate : cloud-native projects
-reach me    : anwitarajendra@gmail.com
-```
+<div align="center">
+  <strong>Where AI meets infrastructure</strong>
+  <br><br>
+  <img src="https://img.shields.io/badge/LLMOps-0b3a45?style=for-the-badge&labelColor=0b3a45" alt="LLMOps" />
+  <img src="https://img.shields.io/badge/AIOps-0b3a45?style=for-the-badge&labelColor=0b3a45" alt="AIOps" />
+  <img src="https://img.shields.io/badge/FinOps-0b3a45?style=for-the-badge&labelColor=0b3a45" alt="FinOps" />
+  <br>
+  <img src="https://img.shields.io/badge/Governance-0b3a45?style=for-the-badge&labelColor=0b3a45" alt="Governance" />
+  <img src="https://img.shields.io/badge/Release%20Management-0b3a45?style=for-the-badge&labelColor=0b3a45" alt="Release Management" />
+  <img src="https://img.shields.io/badge/Full--Stack%20Development-0b3a45?style=for-the-badge&labelColor=0b3a45" alt="Full-Stack Development" />
+  <br><br>
+  <img src="https://img.shields.io/badge/Open%20to%20Work-00F5FF?style=flat-square&labelColor=0d1117&color=00F5FF" alt="Open to Work" />
+</div>
 
 ---
 
@@ -75,8 +72,8 @@ reach me    : anwitarajendra@gmail.com
       <td align="center" width="96"><img src="https://skillicons.dev/icons?i=git" width="65" height="65" alt="Git" /><br><strong>Git</strong></td>
       <td align="center" width="96"><img src="https://skillicons.dev/icons?i=githubactions" width="65" height="65" alt="GitHub Actions" /><br><strong>GitHub Actions</strong></td>
       <td align="center" width="96"><img src="https://skillicons.dev/icons?i=gradle" width="65" height="65" alt="Gradle" /><br><strong>Gradle</strong></td>
-      <td align="center" width="96"><img src="https://skillicons.dev/icons?i=jira" width="65" height="65" alt="Jira" /><br><strong>Jira</strong></td>
-      <td align="center" width="96"><img src="https://skillicons.dev/icons?i=powerbi" width="65" height="65" alt="Power BI" /><br><strong>Power BI</strong></td>
+      <td align="center" width="96"><img src="assets/jira.svg" width="65" height="65" alt="Jira" /><br><strong>Jira</strong></td>
+      <td align="center" width="96"><img src="assets/powerbi.svg" width="65" height="65" alt="Power BI" /><br><strong>Power BI</strong></td>
     </tr>
   </table>
 </div>
